@@ -1,5 +1,3 @@
-# Wiki Proyecto_Kronos_Data
-
 
 ## Informe planificación del primer sprint
 
