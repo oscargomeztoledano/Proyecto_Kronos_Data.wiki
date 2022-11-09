@@ -1,0 +1,5 @@
+En esta wiki subiremos información de interés referente al proyecto kronos data.
+***
+
+## Páginas:
+* [Planificación primer sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Planificaci%C3%B3n-primer-sprint)
