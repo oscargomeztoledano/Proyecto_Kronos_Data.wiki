@@ -1,8 +1,7 @@
 
 ## Informe planificación del primer sprint
 
-  
-  - Planificación:
+    - Planificación:
   
       - Previo comienzo del sprint: 
         
@@ -25,3 +24,12 @@
         Mas o menos en la mitad del sprint teníamos las dos primeras historias de uso en review:
         
         https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/blob/master/Planificaci%C3%B3n/2.png
+        
+        
+      - Fin del sprint: 
+        
+        Al finalizar el sprint solo completamos 2 de las 4 historias de uso planificadas en el sprint, estas se encuentran en la columna "Done":
+        
+        https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/blob/master/Planificaci%C3%B3n/3.png
+  
+    
