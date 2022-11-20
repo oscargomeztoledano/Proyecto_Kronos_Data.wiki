@@ -19,5 +19,5 @@
     Finalizado el sprint conseguimos implementar 3 historias de uso, estas pasan a "in review" para realizar pruebas de calidad y testing. En 
     en siguientes sprints terminaremos de implementar todas las funcionalidades y realizaremos las pruebas de calidad y testing:
 
-![6](https://user-images.githubusercontent.com/99763441/202914732-3868889f-3f44-4d84-a6f4-71f52c0d4259.PNG)
 
+    ![6](https://user-images.githubusercontent.com/99763441/202915854-661dc729-05d5-4704-9491-f61a6cb695d4.PNG)
