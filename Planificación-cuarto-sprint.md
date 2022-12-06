@@ -1,5 +1,6 @@
 ## Informe de la planificación del cuarto sprint
 
+Sprint comprendido entre el 27-11-2022 hasta el 4-12-2022
 * **Comienzo del sprint**
 
 En la siguiente imagen podemos observar el estado del proyecto al comienzo del cuarto sprint 
