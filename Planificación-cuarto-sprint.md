@@ -12,3 +12,11 @@ En la siguiente imagen podemos ver como han ido evolucionando las gráficas de s
 
 
 Al finalizar el sprint haremos una comparativa tras resolver code smells, bugs y security hotspots.
+
+* **Final del sprint**
+
+En la siguiente imagen podemos observar el estado del proyecto al final de este sprint
+![projecto 2](https://user-images.githubusercontent.com/99763441/205898911-5bd9c962-8bf5-48fb-8370-fa90e59e9ebd.PNG)
+
+En la siguiente imagen podemos ver la reducción de code smells resueltos en este sprint
+![sonar 2](https://user-images.githubusercontent.com/99763441/205899877-09fc453f-c044-4803-8108-5340f1ff59b5.PNG)
