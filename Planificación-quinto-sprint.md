@@ -6,7 +6,7 @@ Este sprint comprende el tiempo entre el 4-12-2022 hasta el 11-12-2022
 
 Estado inicial:
 
-![projecto 1](https://user-images.githubusercontent.com/99763441/205900812-2e84633e-c5e9-4c67-afab-8790696e5430.PNG)
+![projecto 1](https://user-images.githubusercontent.com/99763441/206842884-2b734afe-4e58-4a52-8b38-221400ca1e6e.PNG)
 
 Estado del proyecto en sonar:
 
