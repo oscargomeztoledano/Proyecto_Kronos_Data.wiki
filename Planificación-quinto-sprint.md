@@ -2,7 +2,7 @@
 
 Este sprint comprende el tiempo entre el 4-12-2022 hasta el 11-12-2022
 
-* **comienzo del sprint**
+* **Comienzo del sprint**
 
 Estado inicial:
 
@@ -11,3 +11,10 @@ Estado inicial:
 Estado del proyecto en sonar:
 
 ![sonar 2](https://user-images.githubusercontent.com/99763441/205900881-b7d1189d-7c12-446c-ab16-288109161893.PNG)
+
+
+* **Final del sprint**
+
+En este sprint decidimos colocar todas las funcionalidades que hemos realizado en la columna ready, habiendo realizado su revisión. También hemos terminado la última funcionalidad "Como Director de curso quiero proponer/editar títulos o cursos" y corregido un error de concepto de la funcionalidad "Como estudiante quiero poder realizar la matricula para poder impartir un curso" en la nueva rama "Hot fix".
+
+En este sprint también cambiamos la base de datos, pasamos de utilizar el que creíamos que era un servicio gratuito de aws para bases de datos a utilizar el servicio gratuito de.
