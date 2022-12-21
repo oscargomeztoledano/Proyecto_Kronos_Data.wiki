@@ -40,7 +40,7 @@ Usar Maven nos ha permitido:
 
 En este proyecto la metodología de desarrollo que seguimos es una metodología llamada Scrum. Esta metodología nos permite trabajar de manera adaptativa mediante un ciclo iterativo incremental, para ello debemos dividir las tareas del proyecto en incrementos con una planificación mínima y una corta duración.
 
-Las diferentes funcionalidades del software las describimos en historias de usuario. Estas historias de usuario pasaran a formar parte del product backlog, una pila de producto donde tendremos todo el trabajo que hay que realizar. 
+Las diferentes funcionalidades del software las describimos en historias de usuario. Estas historias de usuario pasaran a formar parte del product backlog, una pila de producto donde tendremos todo el trabajo que hay que realizar. Al comienzo del desarrollo del proyecto decidimos realizar las iteraciones por parejas, ya que tenemos una empresa formada por 4 integrantes, tras una recomendación del cliente optamos por realizar las iteraciones individualmente.
 
 El progreso de un proyecto scrum se realiza en series de iteraciones o sprints, en nuestro caso los sprints tienen una duración aproximada de una semana. En la reunión de planificación del sprint conformamos el sprint backlog, un subconjunto del product backlog con las historias de usuario objetivo del sprint. Los sprints tiene como objetivo crear un prototipo operativo.
 
