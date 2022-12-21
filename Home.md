@@ -16,4 +16,4 @@ En esta wiki subiremos información de interés referente al proyecto kronos dat
 
 * [Informe del quinto sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Informe-del-quinto-sprint)
 
-* [Informe del sexto sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Informe-del-del-sexto-sprint)
+* [Informe del sexto sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Informe-del-sexto-sprint)
