@@ -14,3 +14,9 @@ Esta es la imagen de la planificación del proyecto al comienzo del sprint:
 Este es el estado del análisis de la calidad:
 
 ![comienzo mantenimiento](https://user-images.githubusercontent.com/99763441/208477470-f814872b-4af1-47a2-9709-a5d7b26a5115.PNG)
+
+* **Final del sprint**
+
+Proyecto finalizado
+
+![foto final](https://user-images.githubusercontent.com/99763441/208999149-7b5d3708-803d-48bc-b4d7-a6cb4887c686.PNG)
