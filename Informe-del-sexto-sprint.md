@@ -1,4 +1,4 @@
-## Informe de la planificación del secto sprint
+## Planificación del sexto sprint
 
 Este sprint comprende el tiempo entre el 12-12-2022 hasta el 21-12-2022
 
