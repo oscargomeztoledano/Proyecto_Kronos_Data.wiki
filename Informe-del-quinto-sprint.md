@@ -1,4 +1,4 @@
-## Informe de la planificación del quinto sprint
+## Planificación del quinto sprint
 
 Este sprint comprende el tiempo entre el 4-12-2022 hasta el 11-12-2022
 
