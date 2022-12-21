@@ -8,7 +8,7 @@ En esta wiki subiremos información de interés referente al proyecto kronos dat
 ### Páginas:
 * [Informe del primer sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Planificaci%C3%B3n-primer-sprint)
 
-* [Informe del segundo sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Planificaci%C3%B3n-del-segundo-sprint)
+* [Informe del segundo sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Informe-del-segundo-sprint)
 
 * [Informe del tercer sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Planificaci%C3%B3n-tercer-sprint)
 
