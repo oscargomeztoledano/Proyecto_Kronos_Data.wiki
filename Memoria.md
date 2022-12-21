@@ -90,7 +90,7 @@ Como podemos observar en la imagen hemos reducido el valor de cobertura (Coverag
 
 El concepto de mantenibilidad de un producto software se mide en la capacidad de un producto software a ser modificado. Hay varios tipos de mantenimiento, el mantenimiento correctivo, el mantenimiento preventivo, el mantenimiento perfectivo y el mantenimiento adaptativo.
 
-Hemos llevado a cabo un plan de mantenimiento preventivo con el objetivo de minimizar los bugs producidos en el software y cumplir el Qualitygate mencionado en el apartado de calidad.
+Hemos llevado a cabo un plan de mantenimiento correctivo con el objetivo de minimizar los bugs producidos en el software y cumplir el Qualitygate mencionado en el apartado de calidad.
 
 Nos hemos apoyado en la herramienta SonarCloud para conocer el origen de los bugs y saber como corregirlos. A continuación mostramos una lista de los bugs generados junto con un pequeño resumen sobre como los hemos corregido:
 
