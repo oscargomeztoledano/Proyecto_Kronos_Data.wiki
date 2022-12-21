@@ -47,7 +47,7 @@ El progreso de un proyecto scrum se realiza en series de iteraciones o sprints, 
 Git hub nos permite organizar nuestro proyecto en el apartado projects. En este apartado nos creamos nuestras historias de usuario junto con el product backlog y el sprint backlog. A continuación mostramos una imágen de la planificación de un sprint, como podemos observar disponemos de diferentes columnas que nos van a servir para saber el estado de cada historia de uso (in progress, in review, ready y done).
 
 
-IMAGEN PROYECTO. 
+![projecto 1](https://user-images.githubusercontent.com/99763441/208980385-3bab0769-fcb4-4def-a786-3b5b5e5487f4.PNG)
 
 ---
 
@@ -66,11 +66,13 @@ Para realizar los analisis de calidad utilizamos SonarCloud y lo configuramos si
 
 Esta es una imagen de lo mencionado anteriormente:
 
-IMAGEN DE SONAR 
+![sonar_informe](https://user-images.githubusercontent.com/99763441/208980839-9c6123b6-657e-46e0-9e4f-40d6441023b1.PNG)
+
 
 Sonar nos genera un QualityGate por defecto, que es un minimo de calidad que el software tiene que pasar para poder decir que el software es de calidad. Este QualityGate lo hemos cambiado creando uno propio para nuestro proyecto y lo hemos llamado "Krono_Data" y es el siguiente:
 
-IMAGEN DEL QUALITY GATE
+![qualitygate](https://user-images.githubusercontent.com/99763441/208980939-76353f24-052c-4e29-ac8d-04978c6295be.PNG)
+
 
 Como podemos observar en la imagen hemos reducido el valor de cobertura (Coverage) de un 80% por defecto a un 30%, hemos seleccionado un límite de Bugs en 20, el porcentaje de líneas duplicadas lo hemos subido a un 25% y hemos seleccionado en B los ratios de Maintainability, Reliability y Security.
 
