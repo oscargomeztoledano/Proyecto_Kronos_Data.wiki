@@ -81,6 +81,13 @@ Como podemos observar en la imagen hemos reducido el valor de cobertura (Coverag
 ## Testing
 
 ---
+Para realizar el testing hemos diseñado varios casos de pruebas unitarias, en cada caso hemos comprobado sus funcionalidades. Hemos realizados tests para los paquetes:
+
+       * Presentación(login y ver propuestas de cursos)
+       * Controladores(todos menos GestorPropuestaCurso.java)
+       * Persistencia(todas las clases)
+
+El software pasa todos los test sin dar failures ni errores, pero a la hora de realizar el análisis en sonar no nos muestra un porcentaje de cobertura produciendo así, que no se cumpla el QualityGate
 
 ---
 
