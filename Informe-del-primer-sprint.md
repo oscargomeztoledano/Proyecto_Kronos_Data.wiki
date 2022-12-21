@@ -1,6 +1,6 @@
 
 
-## Informe de la planificación del primer sprint
+## Planificación del primer sprint
 
 
 * **Previo comienzo del sprint:**
