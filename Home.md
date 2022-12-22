@@ -5,7 +5,8 @@ En esta wiki subiremos información de interés referente al proyecto kronos dat
 
 * [Memoria](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Memoria)
 
-### Páginas:
+### Informes:
+
 * [Informe del primer sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Informe-del-primer-sprint)
 
 * [Informe del segundo sprint](https://github.com/oscargomeztoledano/Proyecto_Kronos_Data/wiki/Informe-del-segundo-sprint)
